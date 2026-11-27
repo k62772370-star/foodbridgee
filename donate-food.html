@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate Surplus Food | Food Bridge Jaipur Restaurant Portal</title>
+  <meta name="description" content="List surplus food from your restaurant, cafe, or bakery in under 2 minutes. Free platform connecting donors with verified NGOs in Jaipur.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23E76F36'><path d='M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z'/></svg>">
+  
+  <!-- Font Awesome 6.5 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="donate">
+
+  <!-- ================= TOP NOTICE BAR ================= -->
+  <div class="top-notice-bar">
+    <span class="top-notice-tag">Restaurant Portal</span>
+    <span>🍲 <strong>Zero Food Waste Initiative:</strong> Surplus submissions are instantly visible to 60+ verified Jaipur non-profits.</span>
+    <a href="explore-food.html" class="btn btn-outline btn-sm" style="padding: 0.15rem 0.6rem; font-size: 0.72rem; color: #FFF; border-color: rgba(255,255,255,0.4);">
+      View Marketplace <i class="fa-solid fa-arrow-right"></i>
+    </a>
+  </div>
+
+  <!-- ================= STICKY NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" aria-label="Food Bridge Home">
+        <div class="brand-icon">
+          <i class="fa-solid fa-utensils"></i>
+        </div>
+        <div>
+          <div class="brand-name">Food<span>Bridge</span></div>
+          <span class="brand-subline">Jaipur Surplus Rescue</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="index.html#about" class="nav-link"><i class="fa-solid fa-seedling"></i> About Us</a>
+        <a href="index.html#how-it-works" class="nav-link"><i class="fa-solid fa-route"></i> How It Works</a>
+        <a href="explore-food.html" class="nav-link"><i class="fa-solid fa-compass"></i> Explore Food</a>
+        <a href="donate-food.html" class="nav-link active"><i class="fa-solid fa-bowl-food"></i> Donate Food</a>
+        <a href="ngo-register.html" class="nav-link"><i class="fa-solid fa-handshake-angle"></i> Join as NGO</a>
+        <a href="impact.html" class="nav-link"><i class="fa-solid fa-chart-line"></i> Our Impact</a>
+        <a href="contact.html" class="nav-link"><i class="fa-solid fa-headset"></i> Contact</a>
+      </nav>
+
+      <!-- Right Header Actions -->
+      <div class="navbar-actions">
+        <a href="ngo-register.html" class="btn btn-secondary btn-sm">
+          <i class="fa-solid fa-handshake-angle"></i> Join as NGO
+        </a>
+        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Open Mobile Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE MENU DRAWER ================= -->
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-name">Food<span>Bridge</span></div>
+      <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close Mobile Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="index.html#about" class="mobile-nav-link"><i class="fa-solid fa-seedling"></i> About Us</a></li>
+      <li><a href="index.html#how-it-works" class="mobile-nav-link"><i class="fa-solid fa-route"></i> How It Works</a></li>
+      <li><a href="explore-food.html" class="mobile-nav-link"><i class="fa-solid fa-compass"></i> Explore Food</a></li>
+      <li><a href="donate-food.html" class="mobile-nav-link active"><i class="fa-solid fa-bowl-food"></i> Donate Food</a></li>
+      <li><a href="ngo-register.html" class="mobile-nav-link"><i class="fa-solid fa-handshake-angle"></i> Join as NGO</a></li>
+      <li><a href="impact.html" class="mobile-nav-link"><i class="fa-solid fa-chart-line"></i> Our Impact</a></li>
+      <li><a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-headset"></i> Contact</a></li>
+    </ul>
+    <div class="mobile-drawer-actions">
+      <a href="ngo-register.html" class="btn btn-secondary" style="width: 100%;">
+        <i class="fa-solid fa-handshake-angle"></i> Join as NGO
+      </a>
+      <a href="donate-food.html" class="btn btn-primary" style="width: 100%;">
+        <i class="fa-solid fa-hand-holding-heart"></i> Donate Surplus Food
+      </a>
+    </div>
+  </aside>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+
+    <!-- Page Header Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb-nav">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+          <span>Restaurant Donation Portal</span>
+        </div>
+        <h1 class="page-hero-title">Donate Surplus Food</h1>
+        <p class="page-hero-subtitle">
+          Turn your end-of-day surplus into wholesome meals for local shelters. Simple, fast, and verified.
+        </p>
+        <span class="demo-pill"><i class="fa-solid fa-bolt"></i> SUBMISSIONS ARE INSTANTLY PERSISTED &amp; DISPLAYED IN MARKETPLACE</span>
+      </div>
+    </section>
+
+    <!-- Donation Form Section -->
+    <section class="section section-cream">
+      <div class="container">
+
+        <div class="form-card">
+          <div class="form-header-intro">
+            <h2>Surplus Food Listing Form</h2>
+            <p>
+              Please provide accurate portion sizes and pickup deadlines to allow collecting NGOs to organize insulated transport.
+            </p>
+          </div>
+
+          <form id="restaurant-donation-form">
+
+            <!-- Row 1: Restaurant Info -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Restaurant / Cafe Name <span class="req-star">*</span></label>
+                <input type="text" id="donate-restaurant-name" class="form-input" placeholder="e.g. Royal Rajputana Kitchen" required>
+                <span class="form-helper">The establishment providing the surplus food.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Contact Person Name <span class="req-star">*</span></label>
+                <input type="text" id="donate-contact-person" class="form-input" placeholder="e.g. Chef Sanjay Vyas" required>
+                <span class="form-helper">Kitchen manager or dispatch lead.</span>
+              </div>
+            </div>
+
+            <!-- Row 2: Phone & Pickup Area -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Contact Phone Number <span class="req-star">*</span></label>
+                <input type="tel" id="donate-phone" class="form-input" placeholder="e.g. +91 98290 87654" required>
+                <span class="form-helper">Direct coordination phone for volunteer driver.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Pickup Locality &amp; Address <span class="req-star">*</span></label>
+                <input type="text" id="donate-address" class="form-input" placeholder="e.g. Sector 3, Malviya Nagar, Jaipur" required>
+                <span class="form-helper">Exact kitchen pickup gate or counter location.</span>
+              </div>
+            </div>
+
+            <!-- Row 3: Food Name & Category -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Food Item Title <span class="req-star">*</span></label>
+                <input type="text" id="donate-food-name" class="form-input" placeholder="e.g. Shahi Paneer, Jeera Rice &amp; Roti Boxes" required>
+                <span class="form-helper">Clear, appetizing description of the food.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Food Category <span class="req-star">*</span></label>
+                <select id="donate-category" class="form-select" required>
+                  <option value="">Select Category...</option>
+                  <option value="Indian Meals">Indian Meals (Thalis, Curries, Rice)</option>
+                  <option value="Bakery & Bread">Bakery &amp; Bread (Loaves, Buns, Pastries)</option>
+                  <option value="Fruits & Vegetables">Fruits &amp; Vegetables (Fresh Produce)</option>
+                  <option value="Packaged Food">Packaged Food (Dairy, Juices, Dry Goods)</option>
+                  <option value="Snacks & Beverages">Snacks &amp; Beverages (Samosas, Sandwiches)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Row 4: Quantity & Diet Type -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Available Quantity / Portions <span class="req-star">*</span></label>
+                <input type="text" id="donate-quantity" class="form-input" placeholder="e.g. 35 Meals (Serves 35-40 People)" required>
+                <span class="form-helper">Approximate servings or kilograms.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Dietary Type</label>
+                <select id="donate-veg-type" class="form-select">
+                  <option value="Pure Veg">100% Pure Vegetarian</option>
+                  <option value="Jain Food">Jain (No Root Veggies)</option>
+                  <option value="Vegan">Vegan (Plant Based)</option>
+                  <option value="Contains Egg">Contains Egg</option>
+                  <option value="Non-Veg">Non-Vegetarian</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Row 5: Preparation Time & Strict Pickup Deadline -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Food Preparation Time <span class="req-star">*</span></label>
+                <input type="text" id="donate-preptime" class="form-input" placeholder="e.g. Today, 5:30 PM (Freshly Prepared)" required>
+                <span class="form-helper">When the meal was cooked or packed.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Strict Pickup Deadline <span class="req-star">*</span></label>
+                <input type="text" id="donate-deadline" class="form-input" placeholder="e.g. Today by 10:00 PM" required>
+                <span class="form-helper">Cut-off time before food cannot be safely dispatched.</span>
+              </div>
+            </div>
+
+            <!-- Row 6: Description & Packaging Notes -->
+            <div class="form-group full-width">
+              <label class="form-label">Food Description &amp; Storage Instructions</label>
+              <textarea id="donate-desc" class="form-textarea" rows="3" placeholder="Provide details on packaging (e.g. aluminum trays, disposable boxes), allergen notices, and whether refrigeration is required."></textarea>
+            </div>
+
+            <!-- Row 7: Food Photography Picker -->
+            <div class="form-group full-width">
+              <label class="form-label">Food Photography (Select a high-quality preset or enter URL)</label>
+              <div class="preset-images-picker">
+                <div class="preset-img-option selected" data-url="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80" title="Indian Thali">
+                  <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=200&q=80" alt="Indian Meal Preset">
+                  <div class="check-badge"><i class="fa-solid fa-check"></i></div>
+                </div>
+                <div class="preset-img-option" data-url="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" title="Bakery & Bread">
+                  <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=200&q=80" alt="Bakery Preset">
+                  <div class="check-badge"><i class="fa-solid fa-check"></i></div>
+                </div>
+                <div class="preset-img-option" data-url="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=700&q=80" title="Fresh Produce">
+                  <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=200&q=80" alt="Produce Preset">
+                  <div class="check-badge"><i class="fa-solid fa-check"></i></div>
+                </div>
+                <div class="preset-img-option" data-url="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" title="Snacks & Savouries">
+                  <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=200&q=80" alt="Snacks Preset">
+                  <div class="check-badge"><i class="fa-solid fa-check"></i></div>
+                </div>
+              </div>
+              <div style="margin-top: 0.75rem;">
+                <input type="url" id="donate-custom-img" class="form-input" placeholder="Or paste a custom image URL (optional)...">
+              </div>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="form-actions">
+              <button type="button" class="btn btn-outline" id="btn-reset-donation">
+                <i class="fa-solid fa-rotate-left"></i> Reset Form
+              </button>
+              <button type="submit" class="btn btn-primary btn-lg">
+                <i class="fa-solid fa-cloud-arrow-up"></i> Publish Surplus Listing
+              </button>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Hygiene & Safety Guidelines -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag green-tag">Safety Standards</span>
+          <h2 class="section-title">Food Bridge Donor Guidelines</h2>
+          <p class="section-subtitle">
+            Ensuring untouched, safe food reaches community beneficiaries with complete peace of mind.
+          </p>
+        </div>
+
+        <div class="steps-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="step-card">
+            <div class="step-icon-wrap">
+              <i class="fa-solid fa-temperature-arrow-up"></i>
+            </div>
+            <h3>Temperature Control</h3>
+            <p>
+              Cooked hot foods must be maintained above 60&deg;C or rapidly chilled below 5&deg;C prior to handoff.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon-wrap" style="background-color: var(--color-green-light); color: var(--color-green);">
+              <i class="fa-solid fa-box-open"></i>
+            </div>
+            <h3>Hygienic Packaging</h3>
+            <p>
+              Food must be packaged in clean, food-grade aluminum foil containers, sealable bags, or covered crates.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon-wrap" style="background-color: var(--color-sage-light); color: var(--color-sage-dark);">
+              <i class="fa-solid fa-hand-dots"></i>
+            </div>
+            <h3>Untouched Only</h3>
+            <p>
+              Only unserved banquet/buffet surplus and kitchen batch food is accepted; no dining table leftovers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="demo-disclaimer-note">
+        <i class="fa-solid fa-circle-exclamation"></i> <strong>ACADEMIC / EXHIBITION DEMONSTRATION:</strong> This website is an interactive prototype created for academic presentation and design exhibition. Sample restaurant listings and statistics are illustrative simulation data.
+      </div>
+
+      <div class="footer-top-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <div class="brand-name">Food<span>Bridge</span></div>
+          <span class="brand-subline">Jaipur Surplus Rescue</span>
+          <p>
+            "Turning surplus into smiles, one meal at a time." Connecting restaurants, cafes, and bakeries with non-profit humanitarian groups to nourish our cities responsibly.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore-food.html">Explore Food</a></li>
+            <li><a href="donate-food.html">Donate Food</a></li>
+            <li><a href="ngo-register.html">Join as NGO</a></li>
+            <li><a href="impact.html">Our Impact</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Food Streams -->
+        <div class="footer-col">
+          <h4>Food Streams</h4>
+          <ul class="footer-links">
+            <li><a href="explore-food.html">Indian Meals</a></li>
+            <li><a href="explore-food.html">Bakery &amp; Breads</a></li>
+            <li><a href="explore-food.html">Fruits &amp; Vegetables</a></li>
+            <li><a href="explore-food.html">Packaged Food</a></li>
+            <li><a href="explore-food.html">Snacks &amp; Beverages</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter & Contact -->
+        <div class="footer-col">
+          <h4>Stay Connected</h4>
+          <p style="font-size: 0.85rem; color: #9BA69B; margin-bottom: 0.75rem;">
+            Subscribe to our weekly surplus rescue updates and civic impact metrics.
+          </p>
+          <form id="footer-newsletter-form" class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Enter your email..." required>
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+          <div style="margin-top: 1rem; font-size: 0.82rem; color: #8F9B8F;">
+            <i class="fa-solid fa-location-dot"></i> Malviya Nagar, Jaipur, Rajasthan 302017
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Food Bridge Platform. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</div>
+        <div>
+          <button type="button" onclick="window.FoodBridge.resetToDemoData()" class="btn btn-outline btn-sm" style="font-size:0.75rem; padding:0.25rem 0.6rem; color:#A3AFA3; border-color:#4A524A;">
+            <i class="fa-solid fa-rotate-left"></i> Reset Demo Data
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL: DONATION SUCCESS CONFIRMATION ================= -->
+  <div class="modal-overlay" id="donation-success-modal">
+    <div class="modal-content" style="max-width: 520px; text-align: center;">
+      <div class="modal-body" style="padding: 2.5rem 2rem;">
+        <div style="width: 70px; height: 70px; border-radius: 50%; background: #E8F5E9; color: #2E7D32; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.25rem;">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <div class="demo-pill" style="margin-bottom: 0.75rem;">LISTING PUBLISHED SUCCESSFULLY</div>
+        <h2 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Food Donation Listed!</h2>
+        <p style="color: var(--color-charcoal-muted); font-size: 0.92rem; margin-bottom: 1.5rem;">
+          Your surplus meal entry has been added to our active catalog and is now visible to registered NGOs across Jaipur.
+        </p>
+
+        <div style="background: var(--color-cream-light); padding: 1rem; border-radius: var(--radius-md); margin-bottom: 1.5rem; text-align: left; font-size: 0.88rem; border: 1px solid var(--color-cream-border);">
+          <div><strong>Item:</strong> <span id="success-listing-name"></span></div>
+          <div><strong>Quantity:</strong> <span id="success-listing-qty"></span></div>
+          <div><strong>Pickup Deadline:</strong> <span id="success-listing-deadline" class="text-orange"></span></div>
+        </div>
+
+        <div style="display: flex; gap: 0.75rem; justify-content: center;">
+          <button type="button" class="btn btn-outline modal-cancel-btn">Add Another</button>
+          <a href="explore-food.html" class="btn btn-primary">
+            <i class="fa-solid fa-compass"></i> View in Marketplace
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Core JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

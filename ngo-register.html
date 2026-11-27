@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join as NGO | Food Bridge Non-Profit Network &amp; Food Hub</title>
+  <meta name="description" content="Register your non-profit organization or humanitarian charity with Food Bridge to receive immediate alerts for surplus meals and food donations across Jaipur.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23E76F36'><path d='M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z'/></svg>">
+  
+  <!-- Font Awesome 6.5 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="ngo">
+
+  <!-- ================= TOP NOTICE BAR ================= -->
+  <div class="top-notice-bar">
+    <span class="top-notice-tag">NGO Network Hub</span>
+    <span>🤝 <strong>Join 64+ Non-Profits:</strong> Zero cost for humanitarian groups to access clean, untouched food.</span>
+    <a href="explore-food.html" class="btn btn-outline btn-sm" style="padding: 0.15rem 0.6rem; font-size: 0.72rem; color: #FFF; border-color: rgba(255,255,255,0.4);">
+      Explore Food <i class="fa-solid fa-arrow-right"></i>
+    </a>
+  </div>
+
+  <!-- ================= STICKY NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" aria-label="Food Bridge Home">
+        <div class="brand-icon">
+          <i class="fa-solid fa-utensils"></i>
+        </div>
+        <div>
+          <div class="brand-name">Food<span>Bridge</span></div>
+          <span class="brand-subline">Jaipur Surplus Rescue</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="index.html#about" class="nav-link"><i class="fa-solid fa-seedling"></i> About Us</a>
+        <a href="index.html#how-it-works" class="nav-link"><i class="fa-solid fa-route"></i> How It Works</a>
+        <a href="explore-food.html" class="nav-link"><i class="fa-solid fa-compass"></i> Explore Food</a>
+        <a href="donate-food.html" class="nav-link"><i class="fa-solid fa-bowl-food"></i> Donate Food</a>
+        <a href="ngo-register.html" class="nav-link active"><i class="fa-solid fa-handshake-angle"></i> Join as NGO</a>
+        <a href="impact.html" class="nav-link"><i class="fa-solid fa-chart-line"></i> Our Impact</a>
+        <a href="contact.html" class="nav-link"><i class="fa-solid fa-headset"></i> Contact</a>
+      </nav>
+
+      <!-- Right Header Actions -->
+      <div class="navbar-actions">
+        <a href="ngo-register.html" class="btn btn-secondary btn-sm active" style="box-shadow: 0 4px 12px rgba(36,92,66,0.3);">
+          <i class="fa-solid fa-handshake-angle"></i> Join as NGO
+        </a>
+        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Open Mobile Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE MENU DRAWER ================= -->
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-name">Food<span>Bridge</span></div>
+      <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close Mobile Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="index.html#about" class="mobile-nav-link"><i class="fa-solid fa-seedling"></i> About Us</a></li>
+      <li><a href="index.html#how-it-works" class="mobile-nav-link"><i class="fa-solid fa-route"></i> How It Works</a></li>
+      <li><a href="explore-food.html" class="mobile-nav-link"><i class="fa-solid fa-compass"></i> Explore Food</a></li>
+      <li><a href="donate-food.html" class="mobile-nav-link"><i class="fa-solid fa-bowl-food"></i> Donate Food</a></li>
+      <li><a href="ngo-register.html" class="mobile-nav-link active"><i class="fa-solid fa-handshake-angle"></i> Join as NGO</a></li>
+      <li><a href="impact.html" class="mobile-nav-link"><i class="fa-solid fa-chart-line"></i> Our Impact</a></li>
+      <li><a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-headset"></i> Contact</a></li>
+    </ul>
+    <div class="mobile-drawer-actions">
+      <a href="ngo-register.html" class="btn btn-secondary active" style="width: 100%;">
+        <i class="fa-solid fa-handshake-angle"></i> Join as NGO
+      </a>
+      <a href="donate-food.html" class="btn btn-primary" style="width: 100%;">
+        <i class="fa-solid fa-hand-holding-heart"></i> Donate Surplus Food
+      </a>
+    </div>
+  </aside>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+
+    <!-- Page Header Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb-nav">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+          <span>NGO Onboarding &amp; Food Hub</span>
+        </div>
+        <h1 class="page-hero-title">Join Our Hunger Relief Network</h1>
+        <p class="page-hero-subtitle">
+          Register your non-profit or charitable society to receive real-time surplus notifications and request hot meals for Jaipur communities.
+        </p>
+        <span class="demo-pill"><i class="fa-solid fa-id-card"></i> 100% FREE NON-PROFIT PORTAL &amp; DEMONSTRATION WORKFLOW</span>
+      </div>
+    </section>
+
+    <!-- Interactive NGO Tabs Section -->
+    <section class="section section-cream">
+      <div class="container">
+
+        <!-- Tab Buttons Navigation -->
+        <div class="ngo-tabs-wrapper">
+          <button type="button" class="ngo-tab-btn active" data-tab="ngo-tab-register">
+            <i class="fa-solid fa-id-card"></i> Register New NGO
+          </button>
+          <button type="button" class="ngo-tab-btn" data-tab="ngo-tab-directory">
+            <i class="fa-solid fa-users-viewfinder"></i> Verified NGO Directory
+          </button>
+          <button type="button" class="ngo-tab-btn" data-tab="ngo-tab-request">
+            <i class="fa-solid fa-utensils"></i> Request Surplus Food
+          </button>
+          <button type="button" class="ngo-tab-btn" data-tab="ngo-tab-history">
+            <i class="fa-solid fa-clipboard-list"></i> Active Request History
+          </button>
+        </div>
+
+        <!-- ================= TAB 1: REGISTRATION FORM ================= -->
+        <div class="ngo-tab-pane active" id="ngo-tab-register">
+          <div class="form-card">
+            <div class="form-header-intro" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+              <div>
+                <h2>Non-Profit Verification &amp; Registration</h2>
+                <p>
+                  Fill out your organization details below or use the demo quick-fill to test immediately.
+                </p>
+              </div>
+              <button type="button" class="btn btn-outline-green btn-sm" id="btn-quick-fill-ngo" title="Populate with sample data for quick demonstration">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Fill Demo NGO
+              </button>
+            </div>
+
+            <form id="ngo-registration-form">
+
+              <!-- Row 1: NGO Name & Reg Number -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Organization / NGO Name <span class="req-star">*</span></label>
+                  <input type="text" id="ngo-name" class="form-input" placeholder="e.g. Samarpan Relief Foundation" required>
+                  <span class="form-helper">Official registered name of the charity or trust.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Govt. Registration / Darpan ID <span class="req-star">*</span></label>
+                  <input type="text" id="ngo-reg-no" class="form-input" placeholder="e.g. RJ/2021/009182 or 12A/80G" required>
+                  <span class="form-helper">Society, trust, or NITI Aayog portal number.</span>
+                </div>
+              </div>
+
+              <!-- Row 2: Representative Name & Official Email -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Authorized Contact Person <span class="req-star">*</span></label>
+                  <input type="text" id="ngo-contact-person" class="form-input" placeholder="e.g. Priya Sharma" required>
+                  <span class="form-helper">Field director or food relief coordinator.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Official Email Address <span class="req-star">*</span></label>
+                  <input type="email" id="ngo-email" class="form-input" placeholder="e.g. contact@samarpanrelief.org" required>
+                  <span class="form-helper">For receiving dispatch receipts and alerts.</span>
+                </div>
+              </div>
+
+              <!-- Row 3: Phone & Operating City -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Mobile / Phone Number <span class="req-star">*</span></label>
+                  <input type="tel" id="ngo-phone" class="form-input" placeholder="e.g. +91 98293 45678" required>
+                  <span class="form-helper">Immediate mobile number for pickup driver verification.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Operating City &amp; Primary Zone <span class="req-star">*</span></label>
+                  <input type="text" id="ngo-city" class="form-input" value="Jaipur (Malviya Nagar &amp; Tonk Road)" required>
+                  <span class="form-helper">Areas where your distribution teams operate.</span>
+                </div>
+              </div>
+
+              <!-- Row 4: Primary Cause / Focus & Transport Capability -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Community Focus / Cause</label>
+                  <select id="ngo-cause" class="form-select">
+                    <option value="Hunger Relief">Slum &amp; Daily Wage Worker Feeding</option>
+                    <option value="Children &amp; Orphanages">Orphanages &amp; Street Children</option>
+                    <option value="Elderly Care">Old Age Homes &amp; Palliative Care</option>
+                    <option value="Hospital Shelters">Patient Attendant Night Shelters</option>
+                    <option value="Animal Rescue">Stray Animals &amp; Gaushalas</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Collection Vehicle Capacity</label>
+                  <select id="ngo-vehicle" class="form-select">
+                    <option value="Insulated Van / Auto (Large 50+ Meals)">Insulated Van / Auto (Large 50+ Meals)</option>
+                    <option value="Two-Wheeler with Delivery Box (10-25 Meals)">Two-Wheeler with Delivery Box (10-25 Meals)</option>
+                    <option value="Volunteer Walkers (Local Neighborhood)">Volunteer Walkers (Local Neighborhood)</option>
+                    <option value="Cold Storage Equipped Vehicle">Cold Storage Equipped Vehicle</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Row 5: Operating Office Address -->
+              <div class="form-group full-width">
+                <label class="form-label">Operating Center / Headquarters Address <span class="req-star">*</span></label>
+                <input type="text" id="ngo-address" class="form-input" placeholder="e.g. 14, Govind Marg, Near Apex Hospital, Malviya Nagar, Jaipur" required>
+              </div>
+
+              <!-- Row 6: Description of Non-Profit Mission -->
+              <div class="form-group full-width">
+                <label class="form-label">Brief Organization Description &amp; Food Reach</label>
+                <textarea id="ngo-desc" class="form-textarea" rows="3" placeholder="Tell us about the communities you serve, your daily feeding capacity, and any dietary preferences (e.g. pure vegetarian, soft meals for elderly)."></textarea>
+              </div>
+
+              <!-- Form Actions -->
+              <div class="form-actions">
+                <button type="reset" class="btn btn-outline">
+                  <i class="fa-solid fa-rotate-left"></i> Clear Fields
+                </button>
+                <button type="submit" class="btn btn-secondary btn-lg">
+                  <i class="fa-solid fa-circle-check"></i> Register Organization
+                </button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+        <!-- ================= TAB 2: VERIFIED NGO DIRECTORY ================= -->
+        <div class="ngo-tab-pane" id="ngo-tab-directory">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <h2 style="font-size: 1.8rem; margin-bottom: 0.35rem;">Verified NGO Partner Network</h2>
+              <p style="color: var(--color-charcoal-muted); font-size: 0.95rem;">
+                Accredited humanitarian charities in Jaipur actively participating in surplus food collection.
+              </p>
+            </div>
+            <span class="badge badge-green" id="ngo-count-badge" style="font-size: 0.9rem; padding: 0.5rem 1rem;">
+              Loading NGOs...
+            </span>
+          </div>
+
+          <div class="ngo-roster-grid" id="ngo-roster-grid">
+            <!-- Dynamically populated by script.js -->
+          </div>
+        </div>
+
+        <!-- ================= TAB 3: SURPLUS FOOD REQUEST HUB ================= -->
+        <div class="ngo-tab-pane" id="ngo-tab-request">
+          <div style="margin-bottom: 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+              <div>
+                <h2 style="font-size: 1.8rem; margin-bottom: 0.35rem;">Live Surplus Food Ready for Pickup</h2>
+                <p style="color: var(--color-charcoal-muted); font-size: 0.95rem;">
+                  Click "Request Food" on any active donation to reserve it for your charitable distribution.
+                </p>
+              </div>
+              <a href="explore-food.html" class="btn btn-outline btn-sm">
+                <i class="fa-solid fa-compass"></i> Full Marketplace View
+              </a>
+            </div>
+          </div>
+
+          <div class="food-grid" id="ngo-food-hub-grid">
+            <!-- Dynamically populated by script.js -->
+          </div>
+        </div>
+
+        <!-- ================= TAB 4: ACTIVE REQUEST HISTORY ================= -->
+        <div class="ngo-tab-pane" id="ngo-tab-history">
+          <div style="margin-bottom: 2rem;">
+            <h2 style="font-size: 1.8rem; margin-bottom: 0.35rem;">NGO Food Request &amp; Dispatch Log</h2>
+            <p style="color: var(--color-charcoal-muted); font-size: 0.95rem;">
+              Real-time audit record of surplus meals requested by non-profit teams across Jaipur.
+            </p>
+          </div>
+
+          <div class="requests-log-table-wrap">
+            <table class="requests-table">
+              <thead>
+                <tr>
+                  <th>Food Item</th>
+                  <th>Donor Kitchen</th>
+                  <th>Requesting NGO</th>
+                  <th>Representative</th>
+                  <th>Pickup ETA</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="ngo-requests-tbody">
+                <!-- Dynamically populated by script.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Why Register as NGO Benefits Grid -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag green-tag">NGO Network Benefits</span>
+          <h2 class="section-title">Why Non-Profits Partner with Food Bridge</h2>
+          <p class="section-subtitle">
+            Empowering humanitarian grassroots organizations with reliable, hygienic food supplies.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-icon-wrap" style="background-color: var(--color-green-light); color: var(--color-green);">
+              <i class="fa-solid fa-bell"></i>
+            </div>
+            <h3>Instant Radius Alerts</h3>
+            <p>
+              Receive WhatsApp and web notification pings as soon as a restaurant in your locality logs surplus food.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon-wrap">
+              <i class="fa-solid fa-hand-holding-dollar"></i>
+            </div>
+            <h3>100% Free Food</h3>
+            <p>
+              Zero platform fees or intermediary charges. All food donations are completely gratis for charitable distribution.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon-wrap" style="background-color: var(--color-sage-light); color: var(--color-sage-dark);">
+              <i class="fa-solid fa-shield-virus"></i>
+            </div>
+            <h3>Pre-Vetted Quality</h3>
+            <p>
+              Partner restaurants adhere strictly to temperature and safe handling checklists before handoff.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon-wrap" style="background-color: #FFF3E0; color: #E65100;">
+              <i class="fa-solid fa-file-invoice"></i>
+            </div>
+            <h3>Digital Transfer Receipts</h3>
+            <p>
+              Maintain transparent digital audit logs for CSR stakeholders and government regulatory reporting.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="demo-disclaimer-note">
+        <i class="fa-solid fa-circle-exclamation"></i> <strong>ACADEMIC / EXHIBITION DEMONSTRATION:</strong> This website is an interactive prototype created for academic presentation and design exhibition. Sample restaurant listings and statistics are illustrative simulation data.
+      </div>
+
+      <div class="footer-top-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <div class="brand-name">Food<span>Bridge</span></div>
+          <span class="brand-subline">Jaipur Surplus Rescue</span>
+          <p>
+            "Turning surplus into smiles, one meal at a time." Connecting restaurants, cafes, and bakeries with non-profit humanitarian groups to nourish our cities responsibly.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore-food.html">Explore Food</a></li>
+            <li><a href="donate-food.html">Donate Food</a></li>
+            <li><a href="ngo-register.html">Join as NGO</a></li>
+            <li><a href="impact.html">Our Impact</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Food Streams -->
+        <div class="footer-col">
+          <h4>Food Streams</h4>
+          <ul class="footer-links">
+            <li><a href="explore-food.html">Indian Meals</a></li>
+            <li><a href="explore-food.html">Bakery &amp; Breads</a></li>
+            <li><a href="explore-food.html">Fruits &amp; Vegetables</a></li>
+            <li><a href="explore-food.html">Packaged Food</a></li>
+            <li><a href="explore-food.html">Snacks &amp; Beverages</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter & Contact -->
+        <div class="footer-col">
+          <h4>Stay Connected</h4>
+          <p style="font-size: 0.85rem; color: #9BA69B; margin-bottom: 0.75rem;">
+            Subscribe to our weekly surplus rescue updates and civic impact metrics.
+          </p>
+          <form id="footer-newsletter-form" class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Enter your email..." required>
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+          <div style="margin-top: 1rem; font-size: 0.82rem; color: #8F9B8F;">
+            <i class="fa-solid fa-location-dot"></i> Malviya Nagar, Jaipur, Rajasthan 302017
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Food Bridge Platform. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</div>
+        <div>
+          <button type="button" onclick="window.FoodBridge.resetToDemoData()" class="btn btn-outline btn-sm" style="font-size:0.75rem; padding:0.25rem 0.6rem; color:#A3AFA3; border-color:#4A524A;">
+            <i class="fa-solid fa-rotate-left"></i> Reset Demo Data
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL: NGO REGISTRATION SUCCESS ================= -->
+  <div class="modal-overlay" id="ngo-success-modal">
+    <div class="modal-content" style="max-width: 520px; text-align: center;">
+      <button type="button" class="modal-close-btn" aria-label="Close Modal">&times;</button>
+      <div class="modal-body" style="padding: 2.5rem 2rem;">
+        <div style="width: 70px; height: 70px; border-radius: 50%; background: #E8F5E9; color: #2E7D32; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.25rem;">
+          <i class="fa-solid fa-handshake-angle"></i>
+        </div>
+        <div class="demo-pill" style="margin-bottom: 0.75rem;">NGO ONBOARDING DEMONSTRATION</div>
+        <h2 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Registration Confirmed!</h2>
+        <p style="color: var(--color-charcoal-muted); font-size: 0.92rem; margin-bottom: 1.5rem;">
+          Welcome to the Food Bridge Network. Your organization profile is now stored in local demonstration data and approved to request surplus food across Jaipur.
+        </p>
+
+        <div style="background: var(--color-cream-light); padding: 1rem; border-radius: var(--radius-md); margin-bottom: 1.5rem; text-align: left; font-size: 0.88rem; border: 1px solid var(--color-cream-border);">
+          <div><strong>NGO:</strong> <span id="success-ngo-name"></span></div>
+          <div><strong>Registration No:</strong> <span id="success-ngo-reg"></span></div>
+          <div><strong>Status:</strong> <span class="badge badge-green">Demo Approved</span></div>
+        </div>
+
+        <div style="display: flex; gap: 0.75rem; justify-content: center;">
+          <button type="button" class="btn btn-outline modal-cancel-btn">Close</button>
+          <button type="button" class="btn btn-primary" onclick="window.FoodBridge.closeModal('ngo-success-modal'); window.FoodBridge.switchNgoTab('ngo-tab-request');">
+            <i class="fa-solid fa-utensils"></i> Browse Food to Request
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: FOOD DETAILS ================= -->
+  <div class="modal-overlay" id="food-details-modal">
+    <div class="modal-content">
+      <button type="button" class="modal-close-btn" aria-label="Close Modal">&times;</button>
+      <img src="" alt="Food details image" class="modal-hero-img" id="modal-food-img">
+      <div class="modal-body">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
+          <span class="badge badge-orange" id="modal-food-category">Category</span>
+          <span class="badge badge-available" id="modal-food-status">Available</span>
+        </div>
+        <h2 id="modal-food-title" style="margin-bottom: 0.4rem; font-size: 1.6rem;">Food Title</h2>
+        <p style="font-weight: 700; color: var(--color-green);" id="modal-food-restaurant">Restaurant Name</p>
+
+        <div class="modal-meta-grid">
+          <div><strong>Quantity:</strong> <span id="modal-food-quantity"></span></div>
+          <div><strong>Location:</strong> <span id="modal-food-location"></span></div>
+          <div><strong>Prep Time:</strong> <span id="modal-food-preptime"></span></div>
+          <div><strong>Pickup Deadline:</strong> <span id="modal-food-deadline" class="text-orange"></span></div>
+        </div>
+
+        <h4 style="margin-bottom: 0.4rem;">Description &amp; Handling Notes:</h4>
+        <p id="modal-food-desc" style="font-size: 0.92rem; margin-bottom: 1.25rem;"></p>
+
+        <div id="modal-food-tags" style="margin-bottom: 1.5rem;"></div>
+
+        <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+          <button type="button" class="btn btn-outline modal-cancel-btn">Close</button>
+          <button type="button" class="btn btn-primary" id="modal-request-cta">
+            <i class="fa-solid fa-hand-holding-heart"></i> Request This Food
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: REQUEST FOOD FORM ================= -->
+  <div class="modal-overlay" id="food-request-modal">
+    <div class="modal-content">
+      <button type="button" class="modal-close-btn" aria-label="Close Modal">&times;</button>
+      <div class="modal-body">
+        <div class="demo-pill" style="margin-bottom: 0.75rem;">DEMO NGO REQUEST WORKFLOW</div>
+        <h2 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Request Surplus Food</h2>
+        <p style="font-size: 0.88rem; color: var(--color-charcoal-muted); margin-bottom: 1.25rem;">
+          Submit your non-profit pickup details. In an active production environment, this notifies the restaurant dispatch team.
+        </p>
+
+        <div style="background: var(--color-cream-light); padding: 1rem; border-radius: var(--radius-md); margin-bottom: 1.5rem; font-size: 0.85rem; border: 1px solid var(--color-cream-border);">
+          <div><strong>Item:</strong> <span id="req-modal-food-name"></span></div>
+          <div><strong>Restaurant:</strong> <span id="req-modal-restaurant"></span></div>
+          <div><strong>Portion:</strong> <span id="req-modal-qty"></span></div>
+          <div><strong>Location:</strong> <span id="req-modal-location"></span></div>
+          <div><strong>Pickup Window:</strong> <span id="req-modal-deadline" class="text-orange"></span></div>
+        </div>
+
+        <form id="ngo-request-form">
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label class="form-label">Registered NGO Name <span class="req-star">*</span></label>
+            <input type="text" id="req-ngo-name" class="form-input" placeholder="e.g. Asha Hunger Relief Foundation" required>
+          </div>
+
+          <div class="form-row" style="margin-bottom: 1rem;">
+            <div class="form-group">
+              <label class="form-label">Volunteer / Representative Name <span class="req-star">*</span></label>
+              <input type="text" id="req-contact-person" class="form-input" placeholder="e.g. Dr. Ramesh Sharma" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Contact Phone Number <span class="req-star">*</span></label>
+              <input type="tel" id="req-phone" class="form-input" placeholder="e.g. +91 98290 12345" required>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label class="form-label">Estimated Pickup Time (ETA) <span class="req-star">*</span></label>
+            <input type="text" id="req-eta" class="form-input" placeholder="e.g. Today by 8:30 PM (Within 45 mins)" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 1.5rem;">
+            <label class="form-label">Transport / Storage Notes</label>
+            <input type="text" id="req-notes" class="form-input" placeholder="e.g. Insulated food carrier van deployed with 2 volunteers">
+          </div>
+
+          <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+            <button type="button" class="btn btn-outline modal-cancel-btn">Cancel</button>
+            <button type="submit" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane"></i> Confirm &amp; Submit Request
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Core JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

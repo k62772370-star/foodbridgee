@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Impact | Food Bridge Environmental &amp; Social Metrics</title>
+  <meta name="description" content="Explore Food Bridge's impact in rescuing surplus food, preventing greenhouse gas emissions, and feeding underserved communities in Jaipur.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23E76F36'><path d='M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z'/></svg>">
+  
+  <!-- Font Awesome 6.5 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="impact">
+
+  <!-- ================= TOP NOTICE BAR ================= -->
+  <div class="top-notice-bar">
+    <span class="top-notice-tag">Impact Data</span>
+    <span>🌱 <strong>UN SDG Alignment:</strong> Delivering measurable progress on Zero Hunger (SDG 2) &amp; Responsible Consumption (SDG 12).</span>
+    <a href="explore-food.html" class="btn btn-outline btn-sm" style="padding: 0.15rem 0.6rem; font-size: 0.72rem; color: #FFF; border-color: rgba(255,255,255,0.4);">
+      Explore Food <i class="fa-solid fa-arrow-right"></i>
+    </a>
+  </div>
+
+  <!-- ================= STICKY NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" aria-label="Food Bridge Home">
+        <div class="brand-icon">
+          <i class="fa-solid fa-utensils"></i>
+        </div>
+        <div>
+          <div class="brand-name">Food<span>Bridge</span></div>
+          <span class="brand-subline">Jaipur Surplus Rescue</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="index.html#about" class="nav-link"><i class="fa-solid fa-seedling"></i> About Us</a>
+        <a href="index.html#how-it-works" class="nav-link"><i class="fa-solid fa-route"></i> How It Works</a>
+        <a href="explore-food.html" class="nav-link"><i class="fa-solid fa-compass"></i> Explore Food</a>
+        <a href="donate-food.html" class="nav-link"><i class="fa-solid fa-bowl-food"></i> Donate Food</a>
+        <a href="ngo-register.html" class="nav-link"><i class="fa-solid fa-handshake-angle"></i> Join as NGO</a>
+        <a href="impact.html" class="nav-link active"><i class="fa-solid fa-chart-line"></i> Our Impact</a>
+        <a href="contact.html" class="nav-link"><i class="fa-solid fa-headset"></i> Contact</a>
+      </nav>
+
+      <!-- Right Header Actions -->
+      <div class="navbar-actions">
+        <a href="ngo-register.html" class="btn btn-secondary btn-sm">
+          <i class="fa-solid fa-handshake-angle"></i> Join as NGO
+        </a>
+        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Open Mobile Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE MENU DRAWER ================= -->
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-name">Food<span>Bridge</span></div>
+      <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close Mobile Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="index.html#about" class="mobile-nav-link"><i class="fa-solid fa-seedling"></i> About Us</a></li>
+      <li><a href="index.html#how-it-works" class="mobile-nav-link"><i class="fa-solid fa-route"></i> How It Works</a></li>
+      <li><a href="explore-food.html" class="mobile-nav-link"><i class="fa-solid fa-compass"></i> Explore Food</a></li>
+      <li><a href="donate-food.html" class="mobile-nav-link"><i class="fa-solid fa-bowl-food"></i> Donate Food</a></li>
+      <li><a href="ngo-register.html" class="mobile-nav-link"><i class="fa-solid fa-handshake-angle"></i> Join as NGO</a></li>
+      <li><a href="impact.html" class="mobile-nav-link active"><i class="fa-solid fa-chart-line"></i> Our Impact</a></li>
+      <li><a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-headset"></i> Contact</a></li>
+    </ul>
+    <div class="mobile-drawer-actions">
+      <a href="ngo-register.html" class="btn btn-secondary" style="width: 100%;">
+        <i class="fa-solid fa-handshake-angle"></i> Join as NGO
+      </a>
+      <a href="donate-food.html" class="btn btn-primary" style="width: 100%;">
+        <i class="fa-solid fa-hand-holding-heart"></i> Donate Surplus Food
+      </a>
+    </div>
+  </aside>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+
+    <!-- Page Header Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb-nav">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+          <span>Our Impact Dashboard</span>
+        </div>
+        <h1 class="page-hero-title">Transparent Numbers, Tangible Change</h1>
+        <p class="page-hero-subtitle">
+          Real data drives real compassion. See how food redistribution converts municipal waste into community vitality.
+        </p>
+        <span class="demo-pill"><i class="fa-solid fa-chart-pie"></i> ILLUSTRATIVE IMPACT METRICS CLEARLY LABELED AS DEMONSTRATION FIGURES</span>
+      </div>
+    </section>
+
+    <!-- Master Stat Cards Section -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="steps-grid" style="grid-template-columns: repeat(4, 1fr); margin-bottom: 3.5rem;">
+          
+          <!-- Card 1 -->
+          <div class="step-card" style="text-align: center; align-items: center;">
+            <div class="step-icon-wrap" style="margin-bottom: 1rem;">
+              <i class="fa-solid fa-bowl-food"></i>
+            </div>
+            <span class="demo-pill" style="margin-bottom: 0.5rem;">DEMO STAT</span>
+            <div class="counter-val" data-target="42850" data-suffix="+" style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: var(--color-orange); line-height: 1.1;">
+              42,850+
+            </div>
+            <h3 style="font-size: 1.1rem; margin-top: 0.4rem; margin-bottom: 0.3rem;">Meals Redistributed</h3>
+            <p style="font-size: 0.82rem; color: var(--color-charcoal-muted);">
+              Nourishing dinner and lunch boxes provided to underserved communities in Jaipur.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="step-card" style="text-align: center; align-items: center;">
+            <div class="step-icon-wrap" style="background-color: var(--color-green-light); color: var(--color-green); margin-bottom: 1rem;">
+              <i class="fa-solid fa-weight-scale"></i>
+            </div>
+            <span class="demo-pill" style="margin-bottom: 0.5rem;">DEMO STAT</span>
+            <div class="counter-val" data-target="18420" data-suffix=" kg" style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: var(--color-green); line-height: 1.1;">
+              18,420 kg
+            </div>
+            <h3 style="font-size: 1.1rem; margin-top: 0.4rem; margin-bottom: 0.3rem;">Food Diverted</h3>
+            <p style="font-size: 0.82rem; color: var(--color-charcoal-muted);">
+              Untouched edible food rescued directly from entering city landfills.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="step-card" style="text-align: center; align-items: center;">
+            <div class="step-icon-wrap" style="background-color: var(--color-sage-light); color: var(--color-sage-dark); margin-bottom: 1rem;">
+              <i class="fa-solid fa-cloud-arrow-down"></i>
+            </div>
+            <span class="demo-pill" style="margin-bottom: 0.5rem;">DEMO STAT</span>
+            <div class="counter-val" data-target="32" data-suffix=" Tons" style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: var(--color-sage-dark); line-height: 1.1;">
+              32 Tons
+            </div>
+            <h3 style="font-size: 1.1rem; margin-top: 0.4rem; margin-bottom: 0.3rem;">CO₂e Emissions Saved</h3>
+            <p style="font-size: 0.82rem; color: var(--color-charcoal-muted);">
+              Methane and greenhouse gases prevented through active food waste prevention.
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="step-card" style="text-align: center; align-items: center;">
+            <div class="step-icon-wrap" style="background-color: #FFF3E0; color: #E65100; margin-bottom: 1rem;">
+              <i class="fa-solid fa-handshake-angle"></i>
+            </div>
+            <span class="demo-pill" style="margin-bottom: 0.5rem;">DEMO STAT</span>
+            <div class="counter-val" data-target="149" data-suffix=" Total" style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: #E65100; line-height: 1.1;">
+              149 Total
+            </div>
+            <h3 style="font-size: 1.1rem; margin-top: 0.4rem; margin-bottom: 0.3rem;">Network Partners</h3>
+            <p style="font-size: 0.82rem; color: var(--color-charcoal-muted);">
+              85 donor kitchens &amp; 64 accredited charitable organizations in Jaipur.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Interactive Calculator Widget -->
+        <div class="impact-calculator-box">
+          <!-- Left: Controls -->
+          <div class="calc-input-section">
+            <span class="section-tag">Interactive Simulator</span>
+            <h3>Surplus Food Impact Calculator</h3>
+            <p style="color: var(--color-charcoal-muted); font-size: 0.92rem; margin-bottom: 1.5rem;">
+              Adjust the slider or enter meal quantity to simulate the environmental and community benefits of rescuing food.
+            </p>
+
+            <div class="slider-container">
+              <div class="slider-labels">
+                <span>10 Meals</span>
+                <span>2,500 Meals</span>
+                <span>5,000 Meals</span>
+              </div>
+              <input type="range" min="10" max="5000" value="250" step="10" class="calc-slider" id="impact-slider">
+            </div>
+
+            <div class="calc-current-display">
+              <label for="impact-input" style="font-weight: 700; font-size: 0.92rem; color: var(--color-charcoal);">
+                Simulate Rescuing:
+              </label>
+              <input type="number" id="impact-input" min="1" max="5000" value="250">
+              <span style="font-weight: 700; color: var(--color-charcoal-muted);">Meals</span>
+            </div>
+          </div>
+
+          <!-- Right: Computed Results -->
+          <div class="calc-results-grid">
+            <div class="calc-result-card">
+              <i class="fa-solid fa-people-roof text-orange"></i>
+              <div class="calc-result-val text-orange" id="calc-res-meals">250</div>
+              <div class="calc-result-lbl">People Fed with Dignity</div>
+            </div>
+
+            <div class="calc-result-card">
+              <i class="fa-solid fa-dumpster-fire text-green"></i>
+              <div class="calc-result-val text-green" id="calc-res-kg">105 kg</div>
+              <div class="calc-result-lbl">Food Waste Kept from Landfill</div>
+            </div>
+
+            <div class="calc-result-card">
+              <i class="fa-solid fa-smog" style="color: var(--color-sage-dark);"></i>
+              <div class="calc-result-val" style="color: var(--color-sage-dark);" id="calc-res-co2">263 kg</div>
+              <div class="calc-result-lbl">CO₂e Emissions Averted</div>
+            </div>
+
+            <div class="calc-result-card">
+              <i class="fa-solid fa-droplet" style="color: #0288D1;"></i>
+              <div class="calc-result-val" style="color: #0288D1;" id="calc-res-water">37,500 L</div>
+              <div class="calc-result-lbl">Agricultural Water Conserved</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- UN Sustainable Development Goals Section -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag green-tag">Global Framework</span>
+          <h2 class="section-title">Aligned with United Nations SDGs</h2>
+          <p class="section-subtitle">
+            Local action in Jaipur directly contributing to international sustainability milestones.
+          </p>
+        </div>
+
+        <div class="steps-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="step-card">
+            <div class="step-icon-wrap" style="background-color: #FEECEB; color: #D32F2F;">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+            <span class="step-role-tag" style="color: #D32F2F;">SDG Goal 2</span>
+            <h3>Zero Hunger</h3>
+            <p>
+              Targeting urban micro-pockets of malnutrition by redistributing untouched nutrient-dense banquet and bakery food.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon-wrap" style="background-color: #FFF8E1; color: #F57C00;">
+              <i class="fa-solid fa-recycle"></i>
+            </div>
+            <span class="step-role-tag" style="color: #F57C00;">SDG Goal 12</span>
+            <h3>Responsible Consumption</h3>
+            <p>
+              Halving per capita food waste at the commercial food service and restaurant level through rapid digital recovery.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon-wrap" style="background-color: var(--color-green-light); color: var(--color-green);">
+              <i class="fa-solid fa-earth-americas"></i>
+            </div>
+            <span class="step-role-tag" style="color: var(--color-green);">SDG Goal 13</span>
+            <h3>Climate Action</h3>
+            <p>
+              Reducing municipal anaerobic decay and greenhouse emissions from rotting organic matter in waste dump facilities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Photo Stories Grid -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Visual Timeline</span>
+          <h2 class="section-title">The Journey from Surplus to Smiles</h2>
+          <p class="section-subtitle">
+            A visual documentation of how surplus food moves safely from commercial kitchens to community meals.
+          </p>
+        </div>
+
+        <div class="categories-grid" style="grid-template-columns: repeat(3, 1fr); gap: 2rem;">
+          <div class="category-card" style="text-align: left;">
+            <div class="category-img-box" style="height: 220px;">
+              <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=80" alt="Restaurant Kitchen Surplus Packing">
+            </div>
+            <div class="category-info" style="padding: 1.5rem;">
+              <span class="demo-pill" style="margin-bottom: 0.5rem;">PHASE 1</span>
+              <h4>Safe Packing at the Kitchen</h4>
+              <p style="font-size: 0.85rem; color: var(--color-charcoal-muted); margin-top: 0.35rem;">
+                Trained culinary staff package untouched banquet surplus into thermal food containers immediately after service.
+              </p>
+            </div>
+          </div>
+
+          <div class="category-card" style="text-align: left;">
+            <div class="category-img-box" style="height: 220px;">
+              <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=700&q=80" alt="NGO Volunteer Collection">
+            </div>
+            <div class="category-info" style="padding: 1.5rem;">
+              <span class="demo-pill" style="margin-bottom: 0.5rem;">PHASE 2</span>
+              <h4>Rapid NGO Collection</h4>
+              <p style="font-size: 0.85rem; color: var(--color-charcoal-muted); margin-top: 0.35rem;">
+                Registered non-profit volunteers arrive within 45 minutes of request confirmation with temperature-inspected vehicles.
+              </p>
+            </div>
+          </div>
+
+          <div class="category-card" style="text-align: left;">
+            <div class="category-img-box" style="height: 220px;">
+              <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=700&q=80" alt="Community Meal Distribution">
+            </div>
+            <div class="category-info" style="padding: 1.5rem;">
+              <span class="demo-pill" style="margin-bottom: 0.5rem;">PHASE 3</span>
+              <h4>Dignified Community Distribution</h4>
+              <p style="font-size: 0.85rem; color: var(--color-charcoal-muted); margin-top: 0.35rem;">
+                Meals are served hot and fresh to families, children, and elders at community centers and evening shelters.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="demo-disclaimer-note">
+        <i class="fa-solid fa-circle-exclamation"></i> <strong>ACADEMIC / EXHIBITION DEMONSTRATION:</strong> This website is an interactive prototype created for academic presentation and design exhibition. Sample restaurant listings and statistics are illustrative simulation data.
+      </div>
+
+      <div class="footer-top-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <div class="brand-name">Food<span>Bridge</span></div>
+          <span class="brand-subline">Jaipur Surplus Rescue</span>
+          <p>
+            "Turning surplus into smiles, one meal at a time." Connecting restaurants, cafes, and bakeries with non-profit humanitarian groups to nourish our cities responsibly.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore-food.html">Explore Food</a></li>
+            <li><a href="donate-food.html">Donate Food</a></li>
+            <li><a href="ngo-register.html">Join as NGO</a></li>
+            <li><a href="impact.html">Our Impact</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Food Streams -->
+        <div class="footer-col">
+          <h4>Food Streams</h4>
+          <ul class="footer-links">
+            <li><a href="explore-food.html">Indian Meals</a></li>
+            <li><a href="explore-food.html">Bakery &amp; Breads</a></li>
+            <li><a href="explore-food.html">Fruits &amp; Vegetables</a></li>
+            <li><a href="explore-food.html">Packaged Food</a></li>
+            <li><a href="explore-food.html">Snacks &amp; Beverages</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter & Contact -->
+        <div class="footer-col">
+          <h4>Stay Connected</h4>
+          <p style="font-size: 0.85rem; color: #9BA69B; margin-bottom: 0.75rem;">
+            Subscribe to our weekly surplus rescue updates and civic impact metrics.
+          </p>
+          <form id="footer-newsletter-form" class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Enter your email..." required>
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+          <div style="margin-top: 1rem; font-size: 0.82rem; color: #8F9B8F;">
+            <i class="fa-solid fa-location-dot"></i> Malviya Nagar, Jaipur, Rajasthan 302017
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Food Bridge Platform. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</div>
+        <div>
+          <button type="button" onclick="window.FoodBridge.resetToDemoData()" class="btn btn-outline btn-sm" style="font-size:0.75rem; padding:0.25rem 0.6rem; color:#A3AFA3; border-color:#4A524A;">
+            <i class="fa-solid fa-rotate-left"></i> Reset Demo Data
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Core JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
